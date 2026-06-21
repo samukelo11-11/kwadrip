@@ -1,0 +1,6 @@
+{
+  "name": "Kwa Drip",
+  "description": "Premium South African contemporary streetwear brand featuring authentic local designs and zero-friction WhatsApp order routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
